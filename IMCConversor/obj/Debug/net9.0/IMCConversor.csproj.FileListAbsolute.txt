@@ -1,0 +1,14 @@
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\bin\Debug\net9.0\IMCConversor.exe
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\bin\Debug\net9.0\IMCConversor.deps.json
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\bin\Debug\net9.0\IMCConversor.runtimeconfig.json
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\bin\Debug\net9.0\IMCConversor.dll
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\bin\Debug\net9.0\IMCConversor.pdb
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.AssemblyInfoInputs.cache
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.AssemblyInfo.cs
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.csproj.CoreCompileInputs.cache
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.dll
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\refint\IMCConversor.dll
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.pdb
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\IMCConversor.genruntimeconfig.cache
+C:\Users\osorn\Desktop\C# 4to trismestre\IMCConversor\IMCConversor\obj\Debug\net9.0\ref\IMCConversor.dll
