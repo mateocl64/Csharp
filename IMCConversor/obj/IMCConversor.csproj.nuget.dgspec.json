@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\osorn\\Desktop\\C# 4to trismestre\\IMCConversor\\IMCConversor\\IMCConversor.csproj": {}
+    "C:\\Users\\osorn\\Csharp\\IMCConversor\\IMCConversor.csproj": {}
   },
   "projects": {
-    "C:\\Users\\osorn\\Desktop\\C# 4to trismestre\\IMCConversor\\IMCConversor\\IMCConversor.csproj": {
+    "C:\\Users\\osorn\\Csharp\\IMCConversor\\IMCConversor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\osorn\\Desktop\\C# 4to trismestre\\IMCConversor\\IMCConversor\\IMCConversor.csproj",
+        "projectUniqueName": "C:\\Users\\osorn\\Csharp\\IMCConversor\\IMCConversor.csproj",
         "projectName": "IMCConversor",
-        "projectPath": "C:\\Users\\osorn\\Desktop\\C# 4to trismestre\\IMCConversor\\IMCConversor\\IMCConversor.csproj",
+        "projectPath": "C:\\Users\\osorn\\Csharp\\IMCConversor\\IMCConversor.csproj",
         "packagesPath": "C:\\Users\\osorn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\osorn\\Desktop\\C# 4to trismestre\\IMCConversor\\IMCConversor\\obj\\",
+        "outputPath": "C:\\Users\\osorn\\Csharp\\IMCConversor\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\osorn\\AppData\\Roaming\\NuGet\\NuGet.Config"

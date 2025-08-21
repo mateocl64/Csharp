@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IMCConversor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+727e59b5b15c072aa64fdd8e31dac16eaac1e886")]
 [assembly: System.Reflection.AssemblyProductAttribute("IMCConversor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IMCConversor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
